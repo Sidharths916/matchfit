@@ -1,0 +1,26 @@
+{
+  "name": "matchfit",
+  "private": true,
+  "version": "1.0.18",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "verify-launcher": "vitest run tests/launcher.integration.test.ts"
+  },
+  "dependencies": {
+    "firebase": "^13.2.0",
+    "lucide-react": "^0.453.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.1",
+    "@types/react-dom": "^19.2.1",
+    "typescript": "5.9.3",
+    "vite": "^7.1.7",
+    "vitest": "^2.1.4"
+  }
+}
