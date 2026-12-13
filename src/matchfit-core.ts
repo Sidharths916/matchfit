@@ -68,8 +68,8 @@ export function createLocalWardrobeStore(storage: WritableStorageLike): Wardrobe
 export function getFirebaseAdapterStatus() {
   return {
     mode: 'firebase' as const,
-    configured: true,
-    message: 'Firebase configured; sign in to enable Firestore wardrobe sync.',
+    configured: Boolean(import.meta.env.VITE_FIREBASE_API_KEY),
+    message: import.meta.env.VITE_FIREBASE_API_KEY ? 'Firebase configured; sign in to enable Firestore wardrobe sync.' : 'Firebase optional; add VITE_FIREBASE_* values to enable cloud sync.',
   };
 }
 

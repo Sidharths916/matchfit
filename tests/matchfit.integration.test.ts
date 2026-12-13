@@ -78,11 +78,11 @@ describe('MatchFit wardrobe integration', () => {
     expect(store.load([])).toEqual([blueTop]);
   });
 
-  it('reports Firebase as configured while requiring user sign-in for sync', () => {
+  it('reports Firebase as optional until public environment variables are supplied', () => {
     expect(getFirebaseAdapterStatus()).toEqual({
       mode: 'firebase',
-      configured: true,
-      message: 'Firebase configured; sign in to enable Firestore wardrobe sync.',
+      configured: false,
+      message: 'Firebase optional; add VITE_FIREBASE_* values to enable cloud sync.',
     });
   });
 
